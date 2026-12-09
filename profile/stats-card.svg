@@ -1,0 +1,46 @@
+<svg width="840" height="200" viewBox="0 0 840 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleId descId">
+  <title id="titleId">abhiram-tekulapalli GitHub activity</title>
+  <desc id="descId">Repositories: 16, commits: 349, pull requests: 6, issues: 0, stars: 0, contributions: 378</desc>
+  <style>
+    .label { font: 600 12px 'Segoe UI', Ubuntu, sans-serif; fill: #8B949E; letter-spacing: .08em; }
+    .value { font: 700 14px 'Segoe UI', Ubuntu, sans-serif; fill: #58D6E8; }
+    .note { font: 400 11px 'Segoe UI', Ubuntu, sans-serif; fill: #6E7681; }
+    .header { font: 600 16px 'Segoe UI', Ubuntu, sans-serif; fill: #58D6E8; }
+    .sub { font: 400 11px 'Segoe UI', Ubuntu, sans-serif; fill: #6E7681; }
+  </style>
+  <rect x="0.5" y="0.5" width="839" height="199" rx="8" fill="#0D1117" stroke="#30363D" />
+  <text x="20" y="26" class="header">Activity.</text>
+  <text x="820" y="26" class="sub" text-anchor="end">@ABHIRAM-TEKULAPALLI · 378 CONTRIBUTIONS</text>
+  <line x1="20" y1="38" x2="820" y2="38" stroke="#21262D" />
+  <text x="20" y="52" class="label">REPOS</text>
+  <text x="420" y="52" class="value" text-anchor="end">16</text>
+  <text x="820" y="52" class="note" text-anchor="end"></text>
+  <text x="20" y="80" class="label">COMMITS</text>
+  <text x="420" y="80" class="value" text-anchor="end">349</text>
+  <text x="820" y="80" class="note" text-anchor="end">this year</text>
+  <text x="20" y="108" class="label">PRS</text>
+  <text x="420" y="108" class="value" text-anchor="end">6</text>
+  <text x="820" y="108" class="note" text-anchor="end">this year</text>
+  <text x="20" y="136" class="label">ISSUES</text>
+  <text x="420" y="136" class="value" text-anchor="end">0</text>
+  <text x="820" y="136" class="note" text-anchor="end">this year</text>
+  <text x="20" y="164" class="label">STARS</text>
+  <text x="420" y="164" class="value" text-anchor="end">0</text>
+  <text x="820" y="164" class="note" text-anchor="end">earned</text>
+  <text x="470" y="52" class="label">JavaScript</text>
+  <rect x="470" y="58" width="300" height="6" rx="3" fill="#21262D" />
+  <rect x="470" y="58" width="99.0" height="6" rx="3" fill="#58D6E8" />
+  <text x="820" y="52" class="value" text-anchor="end">33%</text>
+  <text x="470" y="80" class="label">TypeScript</text>
+  <rect x="470" y="86" width="300" height="6" rx="3" fill="#21262D" />
+  <rect x="470" y="86" width="60.0" height="6" rx="3" fill="#58D6E8" />
+  <text x="820" y="80" class="value" text-anchor="end">20%</text>
+  <text x="470" y="108" class="label">Jupyter Notebook</text>
+  <rect x="470" y="114" width="300" height="6" rx="3" fill="#21262D" />
+  <rect x="470" y="114" width="60.0" height="6" rx="3" fill="#58D6E8" />
+  <text x="820" y="108" class="value" text-anchor="end">20%</text>
+  <text x="470" y="136" class="label">OTHER</text>
+  <rect x="470" y="142" width="300" height="6" rx="3" fill="#21262D" />
+  <rect x="470" y="142" width="81.0" height="6" rx="3" fill="#58D6E8" />
+  <text x="820" y="136" class="value" text-anchor="end">27%</text>
+</svg>

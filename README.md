@@ -10,7 +10,8 @@
 </p>
 
 <p align="center"><b>AI / MACHINE LEARNING · FULL-STACK · DEVELOPER TOOLS</b><br />
-<sub>Computer Science & Engineering (AI/ML) · BVRIT · 2024–2028</sub></p>
+<sub>Computer Science & Engineering (AI/ML) · BVRIT · 2024–2028</sub><br />
+<sub>Last updated: December 2026</sub></p>
 
 ---
 
@@ -31,7 +32,6 @@
 </p>
 
 <p align="center"><img src="https://img.shields.io/badge/SQL%20%7C%20RAG-0D1117?style=flat-square&logoColor=58D6E8" alt="SQL and retrieval-augmented generation" /></p>
-
 <p align="center">
   <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
   <img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
@@ -48,21 +48,27 @@
 
 ---
 
+### Currently
+
+- Building **Research Atlas**, a local research workspace that fuses uploaded documents and web sources into cited, inspectable reports (`FastAPI` · `SQLite FTS5` · `Gemini`).
+- Maintaining **Signal Desk** and **InboxPilot AI**, two Google Apps Script agents that turn Gmail into ranked, scheduled briefings.
+- Open to AI/ML and full-stack internships.
+
 ### Projects
 
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [**Research Atlas**](https://github.com/abhiram-tekulapalli/agentic-rag-research-platform) | Local research workspace that combines uploaded documents and web sources into cited, inspectable reports. | Python · RAG · FastAPI |
 | [**BoreWell Sentinel India**](https://github.com/abhiram-tekulapalli/BoreWell-Sentinel-India) · [Live demo](https://borewell-sentinel-india-rho.vercel.app/) | Maps groundwater quality and turns CGWB measurements into contaminant predictions and testing priorities. | Python · ML · React · Leaflet |
-| [**Online Shopper Intent Radar**](https://github.com/pokephantom98765/Online-Shopper-Intent-Radar) | Predicts purchase intent from browsing sessions and presents the machine-learning workflow in an interactive app. | Python · Pandas · scikit-learn · Streamlit |
+| [**Online Shopper Intent Radar**](https://github.com/abhiram-tekulapalli/Online-Shopper-Intent-Radar) | Predicts purchase intent from browsing sessions and presents the machine-learning workflow in an interactive app. | Python · Pandas · scikit-learn · Streamlit |
 | [**Platform-Based Ad Recommendation**](https://github.com/abhiram-tekulapalli/advertisment-platform-recommendation-system) | Recommends an advertising platform from business, audience, geography, and budget features. | Python · Pandas · NumPy · scikit-learn |
 | [**Mini ML Projects**](https://github.com/abhiram-tekulapalli/Mini-ML-Projects) | Four notebook studies: diabetes prediction, loan approval, sonar rock-vs-mine classification, and spam detection. | Python · Jupyter · scikit-learn |
 | [**InboxPilot AI**](https://github.com/abhiram-tekulapalli/InboxPilot-AI) | Serverless email assistant that organizes inbox signals into a Google Sheets and Telegram digest. | Apps Script · Gemini · Gmail · Sheets |
 | [**SignalDesk**](https://github.com/abhiram-tekulapalli/SignalDesk) | Gathers newsletter updates, summarizes and ranks them, then sends a scheduled private briefing. | Apps Script · Gemini · Gmail · Telegram |
-| [**LaTeX Resume Builder & AI Job Analyzer**](https://github.com/abhiram-tekulapalli/latex-resume-reviewer) | Creates and compiles LaTeX resumes with AI-assisted job matching and keyword analysis. | React · TypeScript · Tectonic · Cloudflare |
-| [**Tex**](https://github.com/abhiram-tekulapalli/tex2pdf) | Chrome extension that compiles LaTeX to PDF locally in the browser with a WebAssembly engine. | TypeScript · React · Vite · WASM |
+| [**LaTeX Resume Builder & AI Job Analyzer**](https://github.com/abhiram-tekulapalli/latex-resume-reviewer) | Creates and compiles LaTeX resumes with AI-assisted job matching and keyword analysis. | React · TypeScript · Express · Cloudflare Workers · Gemini |
+| [**Tex**](https://github.com/abhiram-tekulapalli/tex2pdf) | Chrome extension that compiles a LaTeX subset to PDF locally in the browser, with a built-in editor and preview. | JavaScript · Chrome MV3 · Web Audio |
 | [**Aura New Tab Dashboard**](https://github.com/abhiram-tekulapalli/chrome-dashboard) | Chrome new-tab workspace with clock, shortcuts, notes, todos, Pomodoro timer, and themes. | JavaScript · Chrome MV3 · CSS |
-| [**StudyTravel Simulator**](https://github.com/abhiram-tekulapalli/study-travel-timer) | Gamified focus timer that turns study sessions into flight journeys with progress and session analytics. | React · Vite · Firebase · Gemini |
+| [**StudyTravel Simulator**](https://github.com/abhiram-tekulapalli/study-travel-timer) | Gamified focus timer that turns study sessions into flight journeys with progress and session analytics. | React · Vite · Gemini |
 | [**Portfolio & CMS**](https://github.com/abhiram-tekulapalli/portfolio) | Personal site with a CMS, blog, and live GitHub and LeetCode statistics. | React · TypeScript · Tailwind · Express · MongoDB |
 
 <p align="center"><a href="https://github.com/abhiram-tekulapalli?tab=repositories"><img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES-0D1117?style=for-the-badge&logo=github&logoColor=58D6E8" alt="View all GitHub repositories" /></a></p>
@@ -72,12 +78,10 @@
 ### GitHub Activity
 
 <p align="center">
-  <img src="assets/readme_assets/gh-stats.svg" alt="GitHub activity summary" width="100%" />
+  <img src="profile/stats-card.svg" alt="GitHub activity summary" width="100%" />
 </p>
 
 <p align="center">
-  <img src="profile/stats.svg" alt="GitHub profile statistics" height="170" />
-  &nbsp;&nbsp;
   <img src="profile/top-langs.svg" alt="Most used programming languages" height="170" />
 </p>
 
